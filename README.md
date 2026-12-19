@@ -35,3 +35,7 @@ Have an interview experience worth sharing? Add it as a new file under the match
 ## Support this
 
 This is maintained on personal time, and it only stays useful because people keep contributing their interview experiences. If it helped your prep, starring the repo is the simplest way to say thanks — it also makes the repo easier for the next person to find.
+
+## Technology-wise interview guide
+
+The technology-wise question banks and source coverage audit have moved to the [Technology-Wise private repository](https://github.com/Shubhendu56/Technology-Wise). Access requires repository permission.
